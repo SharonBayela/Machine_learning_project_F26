@@ -1,0 +1,4 @@
+Model,Criterion,Maximum Depth,Actual Depth,Minimum Samples per Leaf,CCP Alpha,Nodes,Leaves,CV Average Precision
+Gini Decision Tree (alternative),gini,8,8,20,0.0,63,32,0.7499248670931431
+Entropy Decision Tree (alternative),entropy,8,8,50,0.0005,33,17,0.7527438053255
+Tuned Decision Tree,entropy,8,8,50,0.0,37,19,0.7537895994594697
